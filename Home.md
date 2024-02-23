@@ -21,7 +21,7 @@ Antes de dar vida à sua estampa, escolha a cor base da sua camiseta. Oferecemos
 ## Entrega Personalizada
 Selecione entre diversas opções de transportadoras para receber sua criação exclusiva. Escolha o método de entrega que melhor atende às suas necessidades, e aguarde sua peça única chegar diretamente à sua porta.
 
-### Membros do Grupo
+## Membros do Grupo
 
 > Cauan Sousa - 22.223.089-8
 
