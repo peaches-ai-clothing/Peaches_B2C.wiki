@@ -1,1 +1,2 @@
-Welcome to the Peaches_B2C wiki!
+![Peaches Logo]("homepage/logo.png")
+
