@@ -1,5 +1,3 @@
-## Processos
-
 - Cadastro/Login
 - Escolher o produto e modelo a ser personalizado
 - Personalização _(escolha da estampa e do tamanho)_
