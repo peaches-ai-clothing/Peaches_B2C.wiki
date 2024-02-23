@@ -1,2 +1,2 @@
-![Peaches Logo]("homepage/logo.png")
+![Peaches Logo]("/homepage/logo.png")
 
