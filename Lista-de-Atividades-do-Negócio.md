@@ -22,6 +22,9 @@
 - Avalia a camiseta recebida e a experiência geral com a Peaches, fornecendo feedback no site.
 
 ## Peaches
+
+- Solicita os dados do cliente e armazena no banco de dados.
+
 - Mantém um sistema de IA (GPT-4) para gerar várias opções de estampas personalizadas com base nas descrições dos clientes.
 
 - Recebe e processa pedidos de camisetas personalizadas através do site.
