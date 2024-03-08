@@ -1,50 +1,117 @@
-## Cliente
-- Acessa o site da Peaches e realiza o cadastro, fornecendo informações pessoais e detalhes de contato.
+# Cadastro/Login
 
-- Explora a galeria de estilos de estampas ou utiliza o prompt para descrever a estampa personalizada desejada.
+![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/fluxogramas/Cadastro_Login.png)
+_Fluxograma do Processo (Cadastro/Login)_
 
-- Fornece uma descrição detalhada da estampa desejada no prompt, incluindo estilo, temas, cores e qualquer outro elemento de design preferencial.
+## Lista de Atividades (Cadastro/Login)
+### Cliente:
+- Seleciona cadastro ou login.
+  - **Entrada** - Se login: insere dados de login (e-mail e senha).
+  - **Entrada** - Se cadastro: insere dados de cadastro (nome, CPF, data de nascimento, e-mail, senha, etc.) e, depois, insere dados de login.
 
-- Recebe várias opções de estampas geradas pela IA com base na descrição fornecida e seleciona a estampa preferida para a camiseta.
+### Peaches:
+- Solicita dados de cadastro ou login (dependendo da escolha do usuário).
+- Valida e-mail e senha.
+- **Saída** - Exibe a tela inicial com a sessão do usuário.
 
-- Seleciona a cor base da camiseta, o tamanho e outras especificações de personalização oferecidas pelo site.
+# Escolha do produto
 
-- Escolhe a opção de entrega, selecionando entre diferentes transportadoras e opções de frete disponíveis.
+![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/fluxogramas/Escolha_do_Produto.png)
+_Fluxograma do Processo (Escolha do Produto)_
 
-- Visualiza um preview da camiseta personalizada com a estampa escolhida e recebe um orçamento instantâneo com base nas personalizações.
+## Lista de Atividades (Escolha do Produto)
+### Cliente:
+- Visualiza o catálogo de produtos.
+- **Entrada** - Escolhe o produto.
 
-- Confirma o pedido e procede com o pagamento online.
+### Peaches:
+- **Saída** - Exibe catálogo de produtos.
+- **Saída** - Prossegue para etapa de personalização.
 
-- Acompanha o status do pedido através de atualizações por e-mail ou na conta de usuário no site.
+# Personalização
 
-- Pode solicitar alterações no pedido antes de a produção começar, se necessário.
+![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/fluxogramas/Personalização.png)
+_Fluxograma do Processo (Personalização)_
 
-- Avalia a camiseta recebida e a experiência geral com a Peaches, fornecendo feedback no site.
 
-## Peaches
+## Lista de Atividades (Personalização)
+### Cliente:
+- **Entrada** - Seleciona tamanho e cor do produto.
+- **Entrada** - Insere descrição do estilo da estampa.
+- **Entrada** - Seleciona estampa ou solicita mais opções de estampa.
 
-- Solicita os dados do cliente e armazena no banco de dados.
+### Peaches:
+- **Saída** - Fornece opções de cor e tamanho para o produto.
+- **Saída** - Solicita descrição do estilo da estampa.
+- **Entrada** - Solicita estampas para IA Generativa.
+- **Saída** - Exibe as estampas geradas pela IA e solicita escolha da estampa para o usuário.
+- Se o usuário escolheu uma estampa:
+  - **Saída** - Adiciona produto ao carrinho.
+- Se o usuário solicitou mais opções de estampa:
+  - **Entrada** - Solicita estampas para IA Generativa (novamente).
 
-- Mantém um sistema de IA (GPT-4) para gerar várias opções de estampas personalizadas com base nas descrições dos clientes.
+### IA Generativa:
+- **Saída** - Cria 5 estampas com a descrição dada.
 
-- Recebe e processa pedidos de camisetas personalizadas através do site.
+# Confirmação do Pedido e Pagamento
 
-- Analisa as especificações do pedido para garantir que estejam alinhadas com a identidade visual da marca e a viabilidade da produção.
+![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/fluxogramas/Confirmação_do_Pedido_Pagamento.png)
+_Fluxograma do Processo (Confirmação do Pedido e Pagamento)_
 
-- Apresenta ao cliente várias opções de estampas geradas pela IA, permitindo que escolha a sua preferida.
+## Lista de Atividades (Confirmação do Pedido e Pagamento)
+### Cliente:
+- **Entrada** - Confirma os itens do carrinho e prossegue para pagamento.
+- **Entrada** - Insere dados de entrega (endereço e nome do destinatário).
+- **Entrada** - Seleciona transportadora de sua preferência.
+- **Entrada** - Seleciona forma de pagamento.
+- **Entrada** - Insere dados de pagamento.
+- Recebe confirmação do pedido.
 
-- Fornece orçamentos instantâneos com base nas personalizações escolhidas pelo cliente.
+### Peaches:
+- **Saída** - Exibe o carrinho de produtos.
+- **Saída** - Solicita dados de entrega (endereço e nome do destinatário).
+- Calcula o frete nas transportadoras parceiras.
+- **Saída** - Exibe opções de transportadoras com os valores dos fretes.
+- **Saída** - Fornece opções de formas de pagamento.
+- **Entrada** - Envia dados de pagamento para a API de pagamento.
+- **Saída** - Envia confirmação do pedido ao cliente.
 
-- Inicia a produção da camiseta sob demanda após a confirmação e o pagamento do pedido.
+### API de Pagamento:
+- **Saída** - Envia resposta de validação da transação (válido ou não válido) para a empresa.
 
-- Mantém o cliente informado sobre o status do pedido, desde a confirmação até a entrega.
+# Envio e Rastreamento do Pedido
 
-- Realiza controle de qualidade para garantir que a camiseta atenda aos padrões da marca antes do envio.
+![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/fluxogramas/Envio_Rastreamento.png)
+_Fluxograma do Processo (Envio e Rastreamento do Pedido)_
 
-- Gerencia o estoque de camisetas base e os suprimentos de impressão para garantir uma produção eficiente.
+## Lista de Atividades (Envio e Rastreamento do Pedido)
+### Cliente:
+- Visualiza as informações de rastreamento.
+- Recebe o pedido da transportadora.
 
-- Facilita a entrega conforme a opção selecionada pelo cliente, em parceria com transportadoras confiáveis.
+### Peaches:
+- Confecciona o produto.
+- **Saída** - Realiza a postagem na transportadora escolhida pelo cliente.
+- **Saída** - Exibe informações de rastreamento ao cliente.
+- **Saída** - Declara pedido como entregue.
 
-- Coleta e analisa feedback dos clientes para melhorar continuamente os produtos e serviços oferecidos.
+### Transportadora:
+- **Entrada** - Recebe o produto e o endereço do destinatário.
+- **Saída** - Fornece informações de rastreamento.
+- Entrega o pedido no endereço do destinatário.
+- **Saída** - Notifica que o produto foi entregue.
 
-- Atualiza o catálogo de estilos de estampas e opções de personalização com base nas tendências de moda e no feedback dos clientes.
+# Avaliação do Produto
+
+![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/fluxogramas/Avaliação.png)
+_Fluxograma do Processo (Avaliação do Produto)_
+
+## Lista de Atividades (Avaliação do Produto)
+### Cliente:
+- **Entrada** - Escreve uma avaliação na página do produto.
+
+### Peaches:
+- **Saída** - Solicita avaliação do produto ao cliente.
+- Exibe a avaliação na página do produto.
+
+
