@@ -39,6 +39,7 @@ _Fluxograma do Processo (Personalização)_
 - Seleciona tamanho e cor do produto.
 - Insere descrição do estilo da estampa.
 - Seleciona estampa ou solicita mais opções de estampa.
+  - **Entrada** - Escolhe a estampas feita pela IA Generativa.
 
 ### Peaches:
 - **Saída** - Fornece opções de cor e tamanho para o produto.
