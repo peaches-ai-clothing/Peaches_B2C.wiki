@@ -36,9 +36,9 @@ _Fluxograma do Processo (Personalização)_
 
 ## Lista de Atividades (Personalização)
 ### Cliente:
-- **Entrada** - Seleciona tamanho e cor do produto.
-- **Entrada** - Insere descrição do estilo da estampa.
-- **Entrada** - Seleciona estampa ou solicita mais opções de estampa.
+- Seleciona tamanho e cor do produto.
+- Insere descrição do estilo da estampa.
+- Seleciona estampa ou solicita mais opções de estampa.
 
 ### Peaches:
 - **Saída** - Fornece opções de cor e tamanho para o produto.
