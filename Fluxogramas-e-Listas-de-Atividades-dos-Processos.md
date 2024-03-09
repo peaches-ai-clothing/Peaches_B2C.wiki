@@ -6,8 +6,10 @@ _Fluxograma do Processo (Cadastro/Login)_
 ## Lista de Atividades (Cadastro/Login)
 ### Cliente:
 - Seleciona cadastro ou login.
-  - **Entrada** - Se login: insere dados de login (e-mail e senha).
-  - **Entrada** - Se cadastro: insere dados de cadastro (nome, CPF, data de nascimento, e-mail, senha, etc.) e, depois, insere dados de login.
+- Se login: insere dados de login 
+  - **Entrada** - e-mail e senha.
+- Se cadastro: insere dados de cadastro e, depois, insere dados de login.
+  - **Entrada** - nome, CPF, data de nascimento, e-mail, senha, etc.
 
 ### Peaches:
 - Solicita dados de cadastro ou login (dependendo da escolha do usuário).
@@ -22,11 +24,11 @@ _Fluxograma do Processo (Escolha do Produto)_
 ## Lista de Atividades (Escolha do Produto)
 ### Cliente:
 - Visualiza o catálogo de produtos.
-- **Entrada** - Escolhe o produto.
+- Escolhe o produto.
 
 ### Peaches:
-- **Saída** - Exibe catálogo de produtos.
-- **Saída** - Prossegue para etapa de personalização.
+- Exibe catálogo de produtos.
+- Prossegue para etapa de personalização.
 
 # Personalização
 
@@ -37,23 +39,26 @@ _Fluxograma do Processo (Personalização)_
 ## Lista de Atividades (Personalização)
 ### Cliente:
 - Seleciona tamanho e cor do produto.
+  - **Entrada** - Tamanho e cor.
 - Insere descrição do estilo da estampa.
+  - **Entrada** - Descrição.
 - Seleciona estampa ou solicita mais opções de estampa.
   - **Entrada** - Estampas feitas pela IA Generativa.
   - **Saída** - Estampa escolhida.
 
 ### Peaches:
-- **Saída** - Fornece opções de cor e tamanho para o produto.
-- **Saída** - Solicita descrição do estilo da estampa.
-- **Entrada** - Solicita estampas para IA Generativa.
+- Fornece opções de cor e tamanho para o produto.
+- Solicita descrição do estilo da estampa.
+- Solicita estampas para IA Generativa.
 - **Saída** - Exibe as estampas geradas pela IA e solicita escolha da estampa para o usuário.
 - Se o usuário escolheu uma estampa:
-  - **Saída** - Adiciona produto ao carrinho.
+  - Adiciona produto ao carrinho.
 - Se o usuário solicitou mais opções de estampa:
-  - **Entrada** - Solicita estampas para IA Generativa (novamente).
+  - Solicita estampas para IA Generativa (novamente).
 
 ### IA Generativa:
-- **Saída** - Cria 5 estampas com a descrição dada.
+- Cria 5 estampas com a descrição dada.
+  - **Saída** - 5 estampas.
 
 # Confirmação do Pedido e Pagamento
 
@@ -62,24 +67,28 @@ _Fluxograma do Processo (Confirmação do Pedido e Pagamento)_
 
 ## Lista de Atividades (Confirmação do Pedido e Pagamento)
 ### Cliente:
-- **Entrada** - Confirma os itens do carrinho e prossegue para pagamento.
-- **Entrada** - Insere dados de entrega (endereço e nome do destinatário).
-- **Entrada** - Seleciona transportadora de sua preferência.
-- **Entrada** - Seleciona forma de pagamento.
-- **Entrada** - Insere dados de pagamento.
+- Confirma os itens do carrinho e prossegue para pagamento.
+- Insere dados de entrega.
+  - **Entrada** - Endereço e nome do destinatário.
+- Seleciona transportadora de sua preferência.
+- Seleciona forma de pagamento.
+- Insere dados de pagamento.
+  - **Entrada** - Dados de pagamento.
 - Recebe confirmação do pedido.
 
 ### Peaches:
-- **Saída** - Exibe o carrinho de produtos.
-- **Saída** - Solicita dados de entrega (endereço e nome do destinatário).
+- Exibe o carrinho de produtos.
+- Solicita dados de entrega. 
+  - **Saída** - Endereço e nome do destinatário.
 - Calcula o frete nas transportadoras parceiras.
-- **Saída** - Exibe opções de transportadoras com os valores dos fretes.
-- **Saída** - Fornece opções de formas de pagamento.
-- **Entrada** - Envia dados de pagamento para a API de pagamento.
-- **Saída** - Envia confirmação do pedido ao cliente.
+- Exibe opções de transportadoras com os valores dos fretes.
+- Fornece opções de formas de pagamento.
+- Envia dados de pagamento para a API de pagamento.
+- Envia confirmação do pedido ao cliente.
 
 ### API de Pagamento:
-- **Saída** - Envia resposta de validação da transação (válido ou não válido) para a empresa.
+- Envia resposta de validação da transação para a empresa.
+  - **Saída** - Válido ou não válido.
 
 # Envio e Rastreamento do Pedido
 
@@ -93,15 +102,15 @@ _Fluxograma do Processo (Envio e Rastreamento do Pedido)_
 
 ### Peaches:
 - Confecciona o produto.
-- **Saída** - Realiza a postagem na transportadora escolhida pelo cliente.
-- **Saída** - Exibe informações de rastreamento ao cliente.
-- **Saída** - Declara pedido como entregue.
+- Realiza a postagem na transportadora escolhida pelo cliente.
+- Exibe informações de rastreamento ao cliente.
+- Declara pedido como entregue.
 
 ### Transportadora:
-- **Entrada** - Recebe o produto e o endereço do destinatário.
-- **Saída** - Fornece informações de rastreamento.
+- Recebe o produto e o endereço do destinatário.
+- Fornece informações de rastreamento.
 - Entrega o pedido no endereço do destinatário.
-- **Saída** - Notifica que o produto foi entregue.
+- Notifica que o produto foi entregue.
 
 # Avaliação do Produto
 
@@ -110,10 +119,12 @@ _Fluxograma do Processo (Avaliação do Produto)_
 
 ## Lista de Atividades (Avaliação do Produto)
 ### Cliente:
-- **Entrada** - Escreve uma avaliação na página do produto.
+- Escreve uma avaliação na página do produto.
+  - **Entrada** - Avaliação do produto.
 
 ### Peaches:
-- **Saída** - Solicita avaliação do produto ao cliente.
+- Solicita avaliação do produto ao cliente.
 - Exibe a avaliação na página do produto.
+  - **Saída** - Avaliação na página do produto.
 
 
