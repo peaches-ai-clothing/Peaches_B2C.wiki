@@ -14,7 +14,8 @@ _Fluxograma do Processo (Cadastro/Login)_
 ### Peaches:
 - Solicita dados de cadastro ou login (dependendo da escolha do usuário).
 - Valida e-mail e senha.
-- **Saída** - Exibe a tela inicial com a sessão do usuário.
+- Exibe a tela inicial com a sessão do usuário.
+  - **Saída** - Tela inicial.
 
 # Escolha do produto
 
@@ -50,7 +51,8 @@ _Fluxograma do Processo (Personalização)_
 - Fornece opções de cor e tamanho para o produto.
 - Solicita descrição do estilo da estampa.
 - Solicita estampas para IA Generativa.
-- **Saída** - Exibe as estampas geradas pela IA e solicita escolha da estampa para o usuário.
+- Exibe as estampas geradas pela IA e solicita escolha da estampa para o usuário.
+  - **Saída** - Estampas geradas pela IA.
 - Se o usuário escolheu uma estampa:
   - Adiciona produto ao carrinho.
 - Se o usuário solicitou mais opções de estampa:
