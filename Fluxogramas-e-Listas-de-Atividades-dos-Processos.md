@@ -85,12 +85,10 @@ _Fluxograma do Processo (Confirmação do Pedido e Pagamento)_
 - Calcula o frete nas transportadoras parceiras.
 - Exibe opções de transportadoras com os valores dos fretes.
 - Fornece opções de formas de pagamento.
-- Envia dados de pagamento para a API de pagamento.
+- Realiza a transação.
+  - **Entrada** - Dados de pagamento.
+  - **Saída** - Confirmação do pagamento.
 - Envia confirmação do pedido ao cliente.
-
-### API de Pagamento:
-- Envia resposta de validação da transação para a empresa.
-  - **Saída** - Válido ou não válido.
 
 # Envio e Rastreamento do Pedido
 
