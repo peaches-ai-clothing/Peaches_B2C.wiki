@@ -1,7 +1,9 @@
-# Para Protótipo Navegável no Figma: [Clique aqui!](https://www.figma.com/proto/HvJ00eFnZACeHQUWfeTz2m/Peaches?type=design&node-id=62-2&t=ZvGxLYvEoHjcHKzs-1&scaling=contain&page-id=0%3A1&mode=design)
+## Para acessar a versão navegável do protótipo no Figma, [clique aqui!](https://www.figma.com/proto/HvJ00eFnZACeHQUWfeTz2m/Peaches?type=design&node-id=62-2&t=ZvGxLYvEoHjcHKzs-1&scaling=contain&page-id=0%3A1&mode=design)
 
-### _Paleta de cores_
 ![image](https://github.com/peaches-ai-clothing/Peaches_B2C/assets/99926760/b6453cf6-466b-4e8a-b1cb-b70823fa5d56)
+_Paleta de cores para padronização_
+
+## Páginas com explicações:
 
 # Cadastro/Login
 ### _Felipe Orlando - 24.122.055-7_
