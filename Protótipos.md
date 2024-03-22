@@ -19,12 +19,25 @@ _Paleta de cores_
 
 # Personalização (escolha da estampa e do tamanho)
 ### _Gustavo Baggio - 24.122.012-8_
+![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/prototipo_web/11.png)
+![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/prototipo_web/12.png)
+![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/prototipo_web/13.png)
+![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/prototipo_web/14.png)
 
 # Confirmação do pedido e pagamento
 ### _Ruan Turola - 24.122.050-8_
+![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/prototipo_web/15.png)
+![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/prototipo_web/16.png)
+![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/prototipo_web/17.png)
+![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/prototipo_web/18.png)
 
 # Envio do pedido/Rastreamento do pedido
 ### _Cauan Sousa - 24.124.084-5_
+![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/prototipo_web/19.png)
+![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/prototipo_web/20.png)
 
 # Avaliação/comentários
 ### _Cauan Sousa - 24.124.084-5_
+![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/prototipo_web/21.png)
+![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/prototipo_web/22.png)
+![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/prototipo_web/23.png)
