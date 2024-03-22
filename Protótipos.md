@@ -3,9 +3,19 @@ _Paleta de cores_
 
 # Cadastro/Login
 _Felipe Orlando - 24.122.055-7_
+https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/prototipo_web/1.png
+https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/prototipo_web/2.png
+https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/prototipo_web/3.png
+https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/prototipo_web/4.png
+https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/prototipo_web/5.png
+https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/prototipo_web/6.png
+https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/prototipo_web/7.png
+https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/prototipo_web/8.png
+https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/prototipo_web/9.png
 
 # Escolher o produto e modelo a ser personalizado
 _Felipe Orlando - 24.122.055-7_
+https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/prototipo_web/10.png
 
 # Personalização (escolha da estampa e do tamanho)
 _Gustavo Baggio - 24.122.012-8_
