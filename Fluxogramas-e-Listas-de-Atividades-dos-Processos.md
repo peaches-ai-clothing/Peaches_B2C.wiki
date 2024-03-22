@@ -19,7 +19,7 @@ _Fluxograma do Processo (Cadastro/Login)_
 
 # Escolha do produto
 
-![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/fluxogramas/Escolha_do_Produto.png)
+![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/fluxogramas/Escolha_Produto.png)
 _Fluxograma do Processo (Escolha do Produto)_
 
 ## Lista de Atividades (Escolha do Produto)
