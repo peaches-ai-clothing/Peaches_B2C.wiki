@@ -1,4 +1,4 @@
-_Paleta (Seção temporária)_
+_Paleta de cores_
 ![image](https://github.com/peaches-ai-clothing/Peaches_B2C/assets/99926760/b6453cf6-466b-4e8a-b1cb-b70823fa5d56)
 
 # Cadastro/Login
