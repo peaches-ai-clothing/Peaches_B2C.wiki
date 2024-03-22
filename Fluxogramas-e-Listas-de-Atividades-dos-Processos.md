@@ -29,7 +29,7 @@ _Fluxograma do Processo (Escolha do Produto)_
 
 ### Peaches:
 - Exibe catálogo de produtos.
-- Prossegue para etapa de personalização.
+- Exibe página do produto.
 
 # Personalização
 
