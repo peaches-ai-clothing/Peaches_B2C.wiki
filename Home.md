@@ -23,7 +23,7 @@ Selecione entre diversas opções de transportadoras para receber sua criação 
 
 ## Membros do Grupo
 
-> Cauan Sousa - 22.223.089-8
+> Cauan Sousa - 24.124.084-5
 
 > Felipe Orlando - 24.122.055-7
 
