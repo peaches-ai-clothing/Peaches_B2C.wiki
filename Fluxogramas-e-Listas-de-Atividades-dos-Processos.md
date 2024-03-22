@@ -64,7 +64,7 @@ _Fluxograma do Processo (Personalização)_
 
 # Confirmação do Pedido e Pagamento
 
-![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/fluxogramas/Confirmação_do_Pedido_Pagamento.png)
+![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/fluxogramas/Confirmação_do_Pedido_e_Pagamento.png)
 _Fluxograma do Processo (Confirmação do Pedido e Pagamento)_
 
 ## Lista de Atividades (Confirmação do Pedido e Pagamento)
