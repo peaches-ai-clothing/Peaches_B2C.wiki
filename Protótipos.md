@@ -2,7 +2,7 @@ _Paleta de cores_
 ![image](https://github.com/peaches-ai-clothing/Peaches_B2C/assets/99926760/b6453cf6-466b-4e8a-b1cb-b70823fa5d56)
 
 # Cadastro/Login
-_Felipe Orlando - 24.122.055-7_
+### _Felipe Orlando - 24.122.055-7_
 ![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/prototipo_web/1.png)
 ![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/prototipo_web/2.png)
 ![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/prototipo_web/3.png)
@@ -14,17 +14,17 @@ _Felipe Orlando - 24.122.055-7_
 ![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/prototipo_web/9.png)
 
 # Escolher o produto e modelo a ser personalizado
-_Felipe Orlando - 24.122.055-7_
+### _Felipe Orlando - 24.122.055-7_
 ![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/prototipo_web/10.png)
 
 # Personalização (escolha da estampa e do tamanho)
-_Gustavo Baggio - 24.122.012-8_
+### _Gustavo Baggio - 24.122.012-8_
 
 # Confirmação do pedido e pagamento
-_Ruan Turola - 24.122.050-8_
+### _Ruan Turola - 24.122.050-8_
 
 # Envio do pedido/Rastreamento do pedido
-_Cauan Sousa - 24.124.084-5_
+### _Cauan Sousa - 24.124.084-5_
 
 # Avaliação/comentários
-_Cauan Sousa - 24.124.084-5_
+### _Cauan Sousa - 24.124.084-5_
