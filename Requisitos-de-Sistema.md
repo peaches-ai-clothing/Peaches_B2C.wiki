@@ -1,1 +1,27 @@
-fhfgh
+| ID  | Requisitos Funcionais |
+| ------------- | ------------- |
+| RF01: | O sistema deve realizar o cadastro do cliente |
+| RF02: | O sistema deve realizar a checagem do login do cliente |
+| RF03: | O sistema deve exibir o catálogo de produtos |
+| RF04: | O sistema deve exibir a página do produto selecionado pelo cliente |
+| RF05: | O sistema deve fornecer opções de tamanho e cor para o produto |
+| RF06: | O sistema deve solicitar a descrição do estilo da estampa |
+| RF07: | O sistema deve solicitar para IA Generativa as estampas com a descrição fornecida pelo cliente |
+| RF08: | O sistema deve exibir as estampas geradas pela IA Generativa  |
+| RF09: | O sistema deve solicitar a escolha da estampa para o cliente  |
+| RF10: | O sistema deve adicionar o produto ao carrinho |
+| RF11: | O sistema deve exibir novas estampas caso o cliente solicite |
+| RF12: | O sistema deve exibir o carrinho de produtos do cliente |
+| RF13: | O sistema deve solicitar os dados de entrega do cliente |
+| RF14: | O sistema deve fornecer opções de frete das transportadoras parceiras |
+| RF15: | O sistema deve fornecer opções de formas de pagamento |
+| RF16: | O sistema deve validar a transação e debitar da forma de pagamento selecionada |
+| RF17: | O sistema deve enviar a confirmação do pedido ao cliente  |
+| RF18: | O sistema deve enviar a lista de pedidos para a equipe de confecção |
+| RF19: | O sistema deve exibir as informações de rastreamento ao cliente |
+| RF20: | O sistema deve declarar o pedido como entregue ao cliente |
+| RF21: | O sistema deve solicitar para o cliente uma avaliação do produto |
+| RF22: | O sistema deve exibir as avaliações dos clientes na página do produto |
+
+
+
