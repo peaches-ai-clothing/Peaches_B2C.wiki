@@ -23,5 +23,14 @@
 | RF21: | O sistema deve solicitar para o cliente uma avaliação do produto |
 | RF22: | O sistema deve exibir as avaliações dos clientes na página do produto |
 
+| ID  | Requisitos Não Funcionais |
+| ------------- | ------------- |
+| RNF01: | Usuários do sistema devem se autenticar com login e senha para comprar um produto |
+| RNF02: | O sistema deve ser multiplataforma |
+| RNF03: | Todas as telas devem ser carregadas em até 4 segundos |
+| RNF04: | O sistema deve estar disponível 24/7 |
+| RNF05: | O sistema será hospedado em uma máquina virtual Oracle Cloud |
+| RNF06: | As páginas web devem ser implementadas usando as linguagens de marcação HTML e CSS e linguagem de programação JavaScript |
+| RNF07: | O servidor web deve ser implementado utilizando o framework Flask e linguagem Python |
 
 
