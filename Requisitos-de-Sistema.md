@@ -32,5 +32,11 @@
 | RNF05: | O sistema será hospedado em uma máquina virtual Oracle Cloud |
 | RNF06: | As páginas web devem ser implementadas usando as linguagens de marcação HTML e CSS e linguagem de programação JavaScript |
 | RNF07: | O servidor web deve ser implementado utilizando o framework Flask e linguagem Python |
+| RNF08: | O sistema deve utilizar a IA Generativa da OpenAI |
 
 
+## Stakeholders ##
+- Clientes 
+- Empresas fornecedoras das camisetas
+- OpenIA 
+- Oracle 
