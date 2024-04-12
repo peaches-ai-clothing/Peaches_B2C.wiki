@@ -1,5 +1,5 @@
 ## Requisitos Funcionais ##
-| ID  | Requisitos Funcionais |
+| ID  | Descrição do Requisito |
 | ------------- | ------------- |
 | RF01 | O sistema deve realizar o cadastro do cliente |
 | RF02 | O sistema deve realizar a checagem do login do cliente |
@@ -26,7 +26,7 @@
 | RF23 | O sistema deve exibir as avaliações dos clientes na página do produto |
 
 ## Requisitos Não Funcionais ##
-| ID  | Requisitos Não Funcionais |
+| ID  | Descrição do Requisito |
 | ------------- | ------------- |
 | RNF01 | Usuários do sistema devem se autenticar com login e senha para comprar um produto |
 | RNF02 | O sistema deve ser multiplataforma |
