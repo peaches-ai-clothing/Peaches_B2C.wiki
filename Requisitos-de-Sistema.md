@@ -1,3 +1,4 @@
+## Requisitos Funcionais ##
 | ID  | Requisitos Funcionais |
 | ------------- | ------------- |
 | RF01: | O sistema deve realizar o cadastro do cliente |
@@ -23,6 +24,7 @@
 | RF21: | O sistema deve solicitar para o cliente uma avaliação do produto |
 | RF22: | O sistema deve exibir as avaliações dos clientes na página do produto |
 
+## Requisitos Não Funcionais ##
 | ID  | Requisitos Não Funcionais |
 | ------------- | ------------- |
 | RNF01: | Usuários do sistema devem se autenticar com login e senha para comprar um produto |
