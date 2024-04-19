@@ -40,6 +40,7 @@
 ## Stakeholders ##
 - <u>Clientes</u>: podem se cadastrar no sistema e realizar a compra de camisetas personalizadas.
 - <u>Empresas fornecedoras das camisetas</u>: fornecerão a matéria prima para as roupas comercializadas no sistema marketplace.
+- <u>API de Pagamento</u>: é responsável pelas transações entre cliente e o marketplace.
 - <u>Equipe de estamparia</u>:  receberá a lista de pedidos do sistema e estampará as camisetas com as estampas especificadas.
 - <u>Transportadoras</u>: realizará a entrega do produto e deverá fornecer informações de rastreamento do pedido.
 - <u>OpenIA (mantenedora da inteligência artificial generativa)</u>: fornecerá a tecnologia de IA generativa por um custo determinado.
