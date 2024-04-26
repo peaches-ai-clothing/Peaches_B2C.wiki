@@ -13,6 +13,6 @@
 | RF12 | UC-07: Visualizar carrinho de produtos |
 | RF13, RF14, RF15, RF16, RF17 | UC-08: Concluir pedido | 
 | RF18 | UC-11: Visualizar lista de pedidos a serem confeccionados |
-| RF19, RF20 | UC09: Rastrear o pedido |
-| RF21, RF22 | UC10: Avaliar o produto |
+| RF19, RF20 | UC-09: Rastrear o pedido |
+| RF21, RF22 | UC-10: Avaliar o produto |
 
