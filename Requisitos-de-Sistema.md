@@ -10,8 +10,8 @@
 | RF07 | O sistema deve solicitar a descrição do estilo da estampa |
 | RF08 | O sistema deve solicitar para IA Generativa as estampas com a descrição fornecida pelo cliente |
 | RF09 | O sistema deve exibir as estampas geradas pela IA Generativa e solicitar a escolha para o cliente |
-| RF10 | O sistema deve adicionar o produto ao carrinho |
-| RF11 | O sistema deve exibir novas estampas caso o cliente solicite |
+| RF10 | O sistema deve exibir novas estampas caso o cliente solicite |
+| RF11 | O sistema deve adicionar o produto ao carrinho |
 | RF12 | O sistema deve exibir o carrinho de produtos do cliente |
 | RF13 | O sistema deve solicitar os dados de entrega do cliente |
 | RF14 | O sistema deve fornecer opções de frete das transportadoras parceiras |
