@@ -1,3 +1,14 @@
+### UC-04 Personalizar o produto
+| Identificação | UC-04 Personalizar o produto |
+|--|--|
+| Função | Escolher o modelo e definir a estampa do produto |
+| Atores | Cliente, IA Generativa |
+| Pré-condição | Estar na página de catálogo |
+| Pós-condição | Direcionamento para página de adicionar produto ao carrinho |
+| Fluxo Principal | 1- O cliente seleciona, dentre as opções do catálogo, o modelo desejado.<br>2- O sistema fornece opções de tamanho e cor para o modelo escolhido.<br>3- O cliente seleciona o tamanho e cor que deseja.<br>4- O sistema solicita ao cliente a inserção da descrição da estampa.<br>5- O cliente preenche com a descrição da estampa que deseja.<br>6- O sistema solicita 5 opções de estampa para a IA Generativa com a descrição fornecida pelo cliente.<br>7- A IA Generativa fornece ao sistema 5 opções de estampa com a descrição solicitada.<br>8- O sistema exibe as opções de estampa geradas pela IA Generativa ao cliente.<br>9- O cliente seleciona a estampa desejada dentre as opções fornecidas. |
+| Fluxo Alternativo | A partir do passo 8 do fluxo principal:<br>9- O cliente, caso não goste de nenhuma das 5 opções de estampa, seleciona a opção "Gerar novas estampas", solicitando a criação de outras 5 estampas distintas com a mesma descrição.<br>Retorna ao passo 6 do fluxo principal.<br><br>A partir do passo 8 do fluxo principal:<br>9- Caso o cliente deseje alterar a descrição da estampa, ele pode selecionar a opção "Voltar".<br>Retorna ao passo 4 do fluxo principal. |
+| Fluxo de Exceção | A partir do passo 6 do fluxo principal:<br>7- Em caso de indisponibilidade da IA Generativa ou erro de conexão, o sistema exibe mensagem de erro: "Não foi possível gerar estampas. Tente novamente mais tarde!"<br>Retorna ao passo 4 do fluxo principal. |
+
 ### UC-06 Visualizar carrinho de produtos
 | Identificação | UC-07 Visualizar carrinho de produtos |
 |--|--|
@@ -30,3 +41,14 @@
 | Fluxo Principal | 1- O cliente seleciona a página do produto comprado.<br>2- O sistema exibe a página do produto.<br>3. O cliente seleciona a opção de avaliar o produto.<br>4- O sistema solicita uma descrição sobre a experiência.<br>5- O cliente preenche o campo de descrição solicitado e envia sua avaliação.<br>6- O sistema recebe a avaliação e exibe a avaliação na página do produto. |
 | Fluxo Alternativo | 1- O cliente seleciona a página meus pedidos.<br>2- O sistema exibe a página dos pedidos.<br>3- O cliente seleciona o pedido que deseja avaliar.<br>4- O sistema retorna informações sobre o produto e solicita uma avaliação.<br>5- O cliente seleciona a opção de avaliar o produto.<br>6- O sistema solicita uma descrição sobre a experiência.<br>7- O cliente preenche o campo de descrição solicitado e envia sua avaliação.<br>8- O sistema recebe a avaliação e exibe a avaliação na página do produto. |
 | Fluxo de Exceção | 1- O cliente seleciona a página do produto comprado.<br>2- O sistema exibe a página do produto.<br>3- O cliente seleciona a opção de avaliar o produto.<br>4- O sistema solicita uma descrição sobre a experiencia.<br>5- O cliente preenche o campo de descrição solicitado e envia sua avaliação.<br>6- Caso o cliente tenha perdido a conexão com o site, será exibida a mensagem de erro: “Não foi enviar sua avaliação! Tente novamente mais tarde.” |
+
+### UC-10 Visualizar lista de pedidos a serem confeccionados
+| Identificação | UC-10 Visualizar lista de pedidos a serem confeccionados |
+|--|--|
+| Função | Receber a lista de produtos que deverão ser confeccionados |
+| Atores | Equipe de estamparia |
+| Pré-condição | Deve haver pelo menos um pedido na lista de confecção |
+| Pós-condição | Não há |
+| Fluxo Principal | 1- A equipe de estamparia recebe a lista de pedidos por e-mail.<br>2- O sistema solicita uma confirmação do recebimento da lista.<br>3- A equipe de estamparia confirma o recebimento para o sistema através de outro e-mail. |
+| Fluxo Alternativo | 1- A equipe de estamparia recebe a lista de pedidos por WhatsApp.<br> 2- O sistema solicita uma confirmação do recebimento da lista.<br>3- A equipe de estamparia confirma o recebimento para o sistema através de uma mensagem. |
+| Fluxo de Exceção | 1- Caso o sistema, por algum problema de conexão, não consiga recuperar a lista de pedidos, exibe mensagem de erro: "Não foi possível emitir a lista de pedidos. Tente novamente mais tarde." |
