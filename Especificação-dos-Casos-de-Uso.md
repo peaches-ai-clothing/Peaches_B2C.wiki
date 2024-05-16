@@ -1,4 +1,15 @@
-### UC-04 Personalizar o produto
+### UC-01 Cadastrar-se
+| Identificação | UC-01 Cadastrar-se |
+|--|--|
+| Função | Criar um cadastro do cliente na loja |
+| Atores | Cliente, Sistema de cadastro alternativo (Google, Apple) |
+| Pré-condição | Estar na página de login |
+| Pós-condição | E-mail de confirmação enviado ao cliente |
+| Fluxo Principal | 1- O cliente seleciona a opção "Crie sua conta" na página de login.<br>2- O sistema retorna um formulário ao cliente, solicitando o preenchimento de seus dados pessoais, e-mail e senha.<br>3- O cliente preenche o formulário com os dados solicitados e confirma o cadastro.<br>4- O sistema recebe os dados de cadastro, exibe mensagem de confirmação e redireciona o cliente para a página de login. |
+| Fluxo Alternativo | 1- O cliente seleciona a opção "Crie sua conta" na página de login.<br>2- O sistema retorna um formulário ao cliente, solicitando o preenchimento de seus dados pessoais, e-mail e senha.<br>3- O cliente, ao invés de preencher o formulário, seleciona a opção de cadastrar-se com um serviço de terceiros (Google ou Apple);<br>4- O sistema recebe os dados de cadastro do sistema de terceiros, exibe mensagem de confirmação e redireciona o cliente para a página inicial (já logado). |
+| Fluxo de Exceção | A partir do passo 3 do fluxo principal:<br>4- Caso o sistema identifique que os dados inseridos são inválidos (formato do CPF incorreto ou senhas discrepantes), exibe mensagem de erro.<br>5- Retorna ao passo 2 do fluxo principal. |
+
+### UC-04 Personalizar o produto e adicionar ao carrinho
 | Identificação | UC-04 Personalizar o produto e adicionar ao carrinho |
 |--|--|
 | Função | Escolher o modelo e definir a estampa do produto |
@@ -9,7 +20,7 @@
 | Fluxo Alternativo | A partir do passo 8 do fluxo principal:<br>9- O cliente, caso não goste de nenhuma das 5 opções de estampa, seleciona a opção "Gerar novas estampas", solicitando a criação de outras 5 estampas distintas com a mesma descrição.<br>Retorna ao passo 6 do fluxo principal.<br><br>A partir do passo 8 do fluxo principal:<br>9- Caso o cliente deseje alterar a descrição da estampa, ele pode selecionar a opção "Voltar".<br>Retorna ao passo 4 do fluxo principal. |
 | Fluxo de Exceção | A partir do passo 6 do fluxo principal:<br>7- Em caso de indisponibilidade da IA Generativa ou erro de conexão, o sistema exibe mensagem de erro: "Não foi possível gerar estampas. Tente novamente mais tarde!"<br>Retorna ao passo 4 do fluxo principal. |
 
-### UC-06 Visualizar carrinho de produtos
+### UC-05 Visualizar carrinho de produtos
 | Identificação | UC-07 Visualizar carrinho de produtos |
 |--|--|
 | Função | Permitir que o cliente visualize todos os produtos que adicionou em seu carrinho |
@@ -20,7 +31,7 @@
 | Fluxo Alternativo | Não há |
 | Fluxo de Exceção | 1- O cliente, a partir de qualquer página, seleciona o ícone de carrinho.<br>2- Caso nenhum produto tenha sido adicionado ao carrinho previamente, ou seja, caso o carrinho esteja vazio, o sistema notifica o cliente com a mensagem: “O carrinho está vazio”, e não muda de página.<br><br>1- O cliente, a partir de qualquer página, seleciona o ícone de carrinho.<br>2- Caso o cliente tenha perdido a conexão com o site, será exibida a mensagem de erro: “Não foi possível carregar o carrinho! Tente novamente mais tarde.” |
 
-### UC-07 Concluir pedido
+### UC-06 Concluir pedido
 | Identificação | UC-08 Concluir pedido |
 |--|--|
 | Função | Coletar os dados de entrega do cliente e realizar a cobrança financeira do pedido |
@@ -31,7 +42,7 @@
 | Fluxo Alternativo | Não há |
 | Fluxo de Exceção | A partir do passo 3 do fluxo principal:<br>4- O sistema identifica que o CEP inserido é invalido e exibe uma mensagem de erro para o cliente: “O CEP inserido é inválido. Verifique o CEP inserido e tente novamente”.<br>5- Retorna ao passo 2 do fluxo principal.<br><br>A partir do passo 11 do fluxo principal:<br>12- A API de pagamento não consegue validar a transação, pois os dados de pagamento são inválidos, e notifica o sistema de que não foi possível efetuar o pagamento.<br>13- O sistema exibe uma mensagem de erro para o cliente: “Não foi possível efetuar o pagamento. Verifique os dados inseridos e tente novamente”.<br>14- Retorna ao passo 10 do fluxo principal. |
 
-### UC-09 Avaliar o produto
+### UC-08 Avaliar o produto
 | Identificação | UC-09 Avaliar o produto |
 |--|--|
 | Função | Avaliar um produto após a compra |
@@ -42,7 +53,7 @@
 | Fluxo Alternativo | 1- O cliente seleciona a página meus pedidos.<br>2- O sistema exibe a página dos pedidos.<br>3- O cliente seleciona o pedido que deseja avaliar.<br>4- O sistema retorna informações sobre o produto e solicita uma avaliação.<br>5- O cliente seleciona a opção de avaliar o produto.<br>6- O sistema solicita uma descrição sobre a experiência.<br>7- O cliente preenche o campo de descrição solicitado e envia sua avaliação.<br>8- O sistema recebe a avaliação e exibe a avaliação na página do produto. |
 | Fluxo de Exceção | 1- O cliente seleciona a página do produto comprado.<br>2- O sistema exibe a página do produto.<br>3- O cliente seleciona a opção de avaliar o produto.<br>4- O sistema solicita uma descrição sobre a experiencia.<br>5- O cliente preenche o campo de descrição solicitado e envia sua avaliação.<br>6- Caso o cliente tenha perdido a conexão com o site, será exibida a mensagem de erro: “Não foi enviar sua avaliação! Tente novamente mais tarde.” |
 
-### UC-10 Visualizar lista de pedidos a serem confeccionados
+### UC-09 Visualizar lista de pedidos a serem confeccionados
 | Identificação | UC-10 Visualizar lista de pedidos a serem confeccionados |
 |--|--|
 | Função | Receber a lista de produtos que deverão ser confeccionados |
