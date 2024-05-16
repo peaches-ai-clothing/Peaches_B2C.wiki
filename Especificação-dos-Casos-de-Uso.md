@@ -1,11 +1,11 @@
 ### UC-04 Personalizar o produto
-| Identificação | UC-04 Personalizar o produto |
+| Identificação | UC-04 Personalizar o produto e adicionar ao carrinho |
 |--|--|
 | Função | Escolher o modelo e definir a estampa do produto |
 | Atores | Cliente, IA Generativa |
 | Pré-condição | Estar na página de catálogo |
-| Pós-condição | Direcionamento para página de adicionar produto ao carrinho |
-| Fluxo Principal | 1- O cliente seleciona, dentre as opções do catálogo, o modelo desejado.<br>2- O sistema fornece opções de tamanho e cor para o modelo escolhido.<br>3- O cliente seleciona o tamanho e cor que deseja.<br>4- O sistema solicita ao cliente a inserção da descrição da estampa.<br>5- O cliente preenche com a descrição da estampa que deseja.<br>6- O sistema solicita 5 opções de estampa para a IA Generativa com a descrição fornecida pelo cliente.<br>7- A IA Generativa fornece ao sistema 5 opções de estampa com a descrição solicitada.<br>8- O sistema exibe as opções de estampa geradas pela IA Generativa ao cliente.<br>9- O cliente seleciona a estampa desejada dentre as opções fornecidas. |
+| Pós-condição | Carrinho atualizado |
+| Fluxo Principal | 1- O cliente seleciona, dentre as opções do catálogo, o modelo desejado.<br>2- O sistema fornece opções de tamanho e cor para o modelo escolhido.<br>3- O cliente seleciona o tamanho e cor que deseja.<br>4- O sistema solicita ao cliente a inserção da descrição da estampa.<br>5- O cliente preenche com a descrição da estampa que deseja.<br>6- O sistema solicita 5 opções de estampa para a IA Generativa com a descrição fornecida pelo cliente.<br>7- A IA Generativa fornece ao sistema 5 opções de estampa com a descrição solicitada.<br>8- O sistema exibe as opções de estampa geradas pela IA Generativa ao cliente.<br>9- O cliente seleciona a estampa desejada dentre as opções fornecidas.<br>10- O sistema adiciona o produto personalizado ao carrinho. |
 | Fluxo Alternativo | A partir do passo 8 do fluxo principal:<br>9- O cliente, caso não goste de nenhuma das 5 opções de estampa, seleciona a opção "Gerar novas estampas", solicitando a criação de outras 5 estampas distintas com a mesma descrição.<br>Retorna ao passo 6 do fluxo principal.<br><br>A partir do passo 8 do fluxo principal:<br>9- Caso o cliente deseje alterar a descrição da estampa, ele pode selecionar a opção "Voltar".<br>Retorna ao passo 4 do fluxo principal. |
 | Fluxo de Exceção | A partir do passo 6 do fluxo principal:<br>7- Em caso de indisponibilidade da IA Generativa ou erro de conexão, o sistema exibe mensagem de erro: "Não foi possível gerar estampas. Tente novamente mais tarde!"<br>Retorna ao passo 4 do fluxo principal. |
 
