@@ -1,4 +1,3 @@
-## Diagrama de Casos de Uso
 ![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/casos_de_uso/diagrama_casos_de_uso.png)
 
 ## Tabela de Rastreabilidade de Requisitos x Casos de Uso
