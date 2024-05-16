@@ -6,8 +6,19 @@
 | Pré-condição | Estar na página de login |
 | Pós-condição | E-mail de confirmação enviado ao cliente |
 | Fluxo Principal | 1- O cliente seleciona a opção "Crie sua conta" na página de login.<br>2- O sistema retorna um formulário ao cliente, solicitando o preenchimento de seus dados pessoais, e-mail e senha.<br>3- O cliente preenche o formulário com os dados solicitados e confirma o cadastro.<br>4- O sistema recebe os dados de cadastro, exibe mensagem de confirmação e redireciona o cliente para a página de login. |
-| Fluxo Alternativo | 1- O cliente seleciona a opção "Crie sua conta" na página de login.<br>2- O sistema retorna um formulário ao cliente, solicitando o preenchimento de seus dados pessoais, e-mail e senha.<br>3- O cliente, ao invés de preencher o formulário, seleciona a opção de cadastrar-se com um serviço de terceiros (Google ou Apple);<br>4- O sistema recebe os dados de cadastro do sistema de terceiros, exibe mensagem de confirmação e redireciona o cliente para a página inicial (já logado). |
+| Fluxo Alternativo | 1- O cliente seleciona a opção "Crie sua conta" na página de login.<br>2- O sistema retorna um formulário ao cliente, solicitando o preenchimento de seus dados pessoais, e-mail e senha.<br>3- O cliente, ao invés de preencher o formulário, seleciona a opção de cadastrar-se com um serviço de terceiros (Google ou Apple).<br>4- O sistema recebe os dados de cadastro do sistema de terceiros, exibe mensagem de confirmação e redireciona o cliente para a página inicial (já logado). |
 | Fluxo de Exceção | A partir do passo 3 do fluxo principal:<br>4- Caso o sistema identifique que os dados inseridos são inválidos (formato do CPF incorreto ou senhas discrepantes), exibe mensagem de erro.<br>5- Retorna ao passo 2 do fluxo principal. |
+
+### UC-02 Logar-se
+| Identificação | UC-02 Logar-se |
+|--|--|
+| Função | Iniciar sessão do usuário na loja |
+| Atores | Cliente, Sistema de cadastro alternativo (Google, Apple) |
+| Pré-condição | Cliente deve possuir um cadastro na loja |
+| Pós-condição | Redirecionamento para página inicial (catálogo) |
+| Fluxo Principal | 1- O cliente seleciona a opção de login.<br>2- O sistema exibe a página de login e solicita o preenchimento dos dados de login (e-mail e senha).<br>3- O cliente preenche os dados de login e realiza o envio do formulário.<br>4- O sistema realiza a verificação dos dados inseridos pelo cliente e exibe a página de início do site (catálogo) com a sessão do usuário. |
+| Fluxo Alternativo | 1- O cliente seleciona a opção de login.<br>2- O sistema exibe a página de login e solicita o preenchimento dos dados de login (e-mail e senha).<br>3- O cliente, ao invés de preencher os dados de login, seleciona a opção de logar-se com um serviço de terceiros (Google ou Apple).<br>4- O sistema recebe os dados de login do sistema de terceiros, exibe mensagem de confirmação e exibe a página de início do site (catálogo) com a sessão do usuário. |
+| Fluxo de Exceção | A partir do passo 3 do fluxo principal:<br>4- Em caso de senha incorreta fornecida pelo usuário, exibe mensagem de erro: "Senha incorreta! Tente novamente".<br>5- Retorna ao passo 2 do fluxo principal.<br><br>A partir do passo 3 do fluxo principal:<br>4- Em caso de e-mail nunca cadastrado na plataforma, exibe mensagem de erro: "E-mail não encontrado na plataforma. Você deve se cadastrar primeiro".<br>5- Retorna ao passo 2 do fluxo principal. |
 
 ### UC-04 Personalizar o produto e adicionar ao carrinho
 | Identificação | UC-04 Personalizar o produto e adicionar ao carrinho |
