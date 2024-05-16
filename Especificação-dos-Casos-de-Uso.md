@@ -20,6 +20,17 @@
 | Fluxo Alternativo | 1- O cliente seleciona a opção de login.<br>2- O sistema exibe a página de login e solicita o preenchimento dos dados de login (e-mail e senha).<br>3- O cliente, ao invés de preencher os dados de login, seleciona a opção de logar-se com um serviço de terceiros (Google ou Apple).<br>4- O sistema recebe os dados de login do sistema de terceiros, exibe mensagem de confirmação e exibe a página de início do site (catálogo) com a sessão do usuário. |
 | Fluxo de Exceção | A partir do passo 3 do fluxo principal:<br>4- Em caso de senha incorreta fornecida pelo usuário, exibe mensagem de erro: "Senha incorreta! Tente novamente".<br>5- Retorna ao passo 2 do fluxo principal.<br><br>A partir do passo 3 do fluxo principal:<br>4- Em caso de e-mail nunca cadastrado na plataforma, exibe mensagem de erro: "E-mail não encontrado na plataforma. Você deve se cadastrar primeiro".<br>5- Retorna ao passo 2 do fluxo principal. |
 
+### UC-03 Visualizar catálogo de produtos
+| Identificação | UC-03 Visualizar catálogo de produtos |
+|--|--|
+| Função | Exibir ao cliente todos os produtos disponíveis na loja |
+| Atores | Cliente |
+| Pré-condição | Não há |
+| Pós-condição | Não há |
+| Fluxo Principal | 1- O cliente, a partir de qualquer página, acessa a página inicial da loja (catálogo).<br>2- O sistema exibe todos os produtos e modelos disponíveis na loja, ordenados por popularidade (quantidade de acessos). |
+| Fluxo Alternativo | Não há |
+| Fluxo de Exceção | 1- O cliente, a partir de qualquer página, acessa a página inicial da loja (catálogo).<br>2-	Caso não haja nenhum produto em estoque, exibe mensagem de erro: "Lamentamos, não há nenhum produto disponível!". |
+
 ### UC-04 Personalizar o produto e adicionar ao carrinho
 | Identificação | UC-04 Personalizar o produto e adicionar ao carrinho |
 |--|--|
@@ -32,7 +43,7 @@
 | Fluxo de Exceção | A partir do passo 6 do fluxo principal:<br>7- Em caso de indisponibilidade da IA Generativa ou erro de conexão, o sistema exibe mensagem de erro: "Não foi possível gerar estampas. Tente novamente mais tarde!"<br>Retorna ao passo 4 do fluxo principal. |
 
 ### UC-05 Visualizar carrinho de produtos
-| Identificação | UC-07 Visualizar carrinho de produtos |
+| Identificação | UC-05 Visualizar carrinho de produtos |
 |--|--|
 | Função | Permitir que o cliente visualize todos os produtos que adicionou em seu carrinho |
 | Atores | Cliente |
@@ -43,7 +54,7 @@
 | Fluxo de Exceção | 1- O cliente, a partir de qualquer página, seleciona o ícone de carrinho.<br>2- Caso nenhum produto tenha sido adicionado ao carrinho previamente, ou seja, caso o carrinho esteja vazio, o sistema notifica o cliente com a mensagem: “O carrinho está vazio”, e não muda de página.<br><br>1- O cliente, a partir de qualquer página, seleciona o ícone de carrinho.<br>2- Caso o cliente tenha perdido a conexão com o site, será exibida a mensagem de erro: “Não foi possível carregar o carrinho! Tente novamente mais tarde.” |
 
 ### UC-06 Concluir pedido
-| Identificação | UC-08 Concluir pedido |
+| Identificação | UC-06 Concluir pedido |
 |--|--|
 | Função | Coletar os dados de entrega do cliente e realizar a cobrança financeira do pedido |
 | Atores | Cliente, API Pagamento |
@@ -53,8 +64,19 @@
 | Fluxo Alternativo | Não há |
 | Fluxo de Exceção | A partir do passo 3 do fluxo principal:<br>4- O sistema identifica que o CEP inserido é invalido e exibe uma mensagem de erro para o cliente: “O CEP inserido é inválido. Verifique o CEP inserido e tente novamente”.<br>5- Retorna ao passo 2 do fluxo principal.<br><br>A partir do passo 11 do fluxo principal:<br>12- A API de pagamento não consegue validar a transação, pois os dados de pagamento são inválidos, e notifica o sistema de que não foi possível efetuar o pagamento.<br>13- O sistema exibe uma mensagem de erro para o cliente: “Não foi possível efetuar o pagamento. Verifique os dados inseridos e tente novamente”.<br>14- Retorna ao passo 10 do fluxo principal. |
 
+### UC-07 Rastrear o pedido
+| Identificação | UC-07 Rastrear o pedido |
+|--|--|
+| Função | Verificar/atualizar o status de entrega do pedido |
+| Atores | Cliente, Transportadora |
+| Pré-condição | Estar logado; Cliente ter pelo menos um pedido ativo; Estar na página "Meus Pedidos" |
+| Pós-condição | Não há |
+| Fluxo Principal | 1- O cliente seleciona a opção "Rastrear pedido" no pedido desejado.<br>2- O sistema solicita as informações de rota e status de entrega do pedido para a transportadora.<br>3- A transportadora devolve ao sistema as informações de rota e status de entrega do pedido.<br>4- O sistema exibe ao cliente o status e rota de entrega atual do pedido selecionado. |
+| Fluxo Alternativo | Não há |
+| Fluxo de Exceção | A partir do passo 2 do fluxo principal:<br>3- Caso o sistema da transportadora esteja indisponível, exibe mensagem de erro.<br>4- Retorna à página de "Meus Pedidos". |
+
 ### UC-08 Avaliar o produto
-| Identificação | UC-09 Avaliar o produto |
+| Identificação | UC-08 Avaliar o produto |
 |--|--|
 | Função | Avaliar um produto após a compra |
 | Atores | Cliente |
@@ -65,7 +87,7 @@
 | Fluxo de Exceção | 1- O cliente seleciona a página do produto comprado.<br>2- O sistema exibe a página do produto.<br>3- O cliente seleciona a opção de avaliar o produto.<br>4- O sistema solicita uma descrição sobre a experiencia.<br>5- O cliente preenche o campo de descrição solicitado e envia sua avaliação.<br>6- Caso o cliente tenha perdido a conexão com o site, será exibida a mensagem de erro: “Não foi enviar sua avaliação! Tente novamente mais tarde.” |
 
 ### UC-09 Visualizar lista de pedidos a serem confeccionados
-| Identificação | UC-10 Visualizar lista de pedidos a serem confeccionados |
+| Identificação | UC-09 Visualizar lista de pedidos a serem confeccionados |
 |--|--|
 | Função | Receber a lista de produtos que deverão ser confeccionados |
 | Atores | Equipe de estamparia |
