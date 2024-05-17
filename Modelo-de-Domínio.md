@@ -1,0 +1,1 @@
+![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/modelo_de_dominio/modelo_de_dominio.png)
