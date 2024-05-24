@@ -1,1 +1,17 @@
 ![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/modelo_de_dominio/modelo_dominio.png)
+
+| Classe | Descrição |
+|--|--|
+| Peaches | É somente a representação da empresa, como classe, para associação de multiplicidade. |
+| Cliente | Essa classe armazena os dados do cliente da empresa, que são utilizados para cadastrá-lo na plataforma. A Peaches pode ter 0 ou muitos clientes, e o cliente só está associado a uma entidade da empresa (é única). |
+| Produto | Essa classe é responsável por representar e armazenar todas as informações de um produto da loja, como modelo, cor, preço, quantidade em estoque, etc. A Peaches deve possuir pelo menos 1 produto (para fazer sentido) e no máximo muitos produtos, e o produto está associado a somente uma Peaches. |
+| Catálogo | Essa classe é responsável por armazenar o modo de ordenação da exibição (popularidade, menor preço, maior preço, etc.) dos produtos no catálogo (página inicial). O sistema possui somente um catálogo, e o catálogo está associado a somente uma Peaches. |
+| Carrinho | Essa classe é responsável por armazenar as informações do carrinho do cliente, seja quantidade de cada produto, valor, etc. Um carrinho é de somente um cliente, e um cliente possui um único carrinho. Um carrinho pode conter 0 (carrinho vazio) ou muitos produtos, e o produto pode estar em 0 ou 1 carrinho (pode estar ou não estar no carrinho). |
+| Estampa | Essa classe armazena a imagem da estampa, que será estampada no produto. Todo produto tem uma estampa (todos os produtos da loja são estampados) e a estampa está somente em um único produto (a estampa é única e diferente para cada produto, essa é o diferencial da loja) |
+| Pedido | Essa classe armazena o pedido do cliente, que se origina, basicamente, da transformação de um carrinho que foi pago. O pedido recebe um identificador (número do pedido), está associado a um pagamento, a uma entrega e entra em uma lista de confecção. |
+| Pagamento | Essa classe armazena todos os dados de pagamento do pedido, e se comunica com a API de Pagamento, para realizar a cobrança pelo pedido. Os dados também podem ser utilizados para gerar um recibo. |
+| Entrega | Essa classe é responsável por armazenar todos os dados da entrega do pedido, sejam os dados do destinatário (endereço, nome, etc.) como as atualizações do status de entrega, fornecidas pela transportadora. |
+| Avaliação | Essa classe armazena uma avaliação do cliente sobre o pedido. Contém um comentário e uma quantidade de estrelas. Cada avaliação está associada a somente um pedido, e o pedido pode conter 0 ou 1 avaliação (ela não é obrigatória). |
+| Equipe de confecção | Realiza a distribuição dos funcionários em equipes, permitindo associar cada equipe com uma demanda diferente (lista de confecção). Cada equipe possui somente uma lista de confecção, e possui pelo menos 1 ou muitos funcionários. |
+| Funcionário | Armazena os dados dos funcionários que trabalham na confecção dos produtos. É importante conhecer o e-mail e WhatsApp dos funcionários para que eles recebem, através destes canais de comunicação, a lista de confecção. |
+| Lista de Confecção | Armazena os dados dos pedidos (e seus respectivos produtos) que estão "em produção" e devem ser confeccionados, no prazo estipulado. Uma lista de confecção pode ter 1 ou mais pedidos, mas cada pedido está em somente 1 única lista de confecção.|
