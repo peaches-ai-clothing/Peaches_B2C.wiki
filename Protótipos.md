@@ -45,3 +45,6 @@ _Paleta de cores para padronização_
 ![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/prototipo_web/21.png)
 ![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/prototipo_web/22.png)
 ![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/prototipo_web/23.png)
+
+# Cadastrar novo produto
+![image](https://github.com/peaches-ai-clothing/Peaches_B2C/blob/main/prototipo_web/24.png)
