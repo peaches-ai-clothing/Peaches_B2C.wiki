@@ -4,7 +4,7 @@
 | Classe | Descrição |
 |--|--|
 | Peaches | É somente a representação da empresa, como classe, para associação de multiplicidade. |
-| Cliente | Essa classe armazena os dados do cliente da empresa, que são utilizados para cadastrá-lo na plataforma. A Peaches pode ter 0 ou muitos clientes, e o cliente só está associado a uma entidade da empresa (é única). |
+| Cliente | Essa classe armazena os dados do cliente da empresa, que são utilizados para cadastrá-lo na plataforma. A Peaches pode ter 0 ou muitos clientes, e o cliente só está associado a uma entidade da empresa (é única). Além disso, o cliente possui um único carrinho, sendo que este também é único para cada cliente (relação de 1 para 1). |
 | Produto | Essa classe é responsável por representar e armazenar todas as informações de um produto da loja, como modelo, cor, preço, quantidade em estoque, etc. A Peaches deve possuir pelo menos 1 produto (para fazer sentido) e no máximo muitos produtos, e o produto está associado a somente uma Peaches. |
 | Catálogo | Essa classe é responsável por armazenar o modo de ordenação da exibição (popularidade, menor preço, maior preço, etc.) dos produtos no catálogo (página inicial). O sistema possui somente um catálogo, e o catálogo está associado a somente uma Peaches. |
 | Carrinho | Essa classe é responsável por armazenar as informações do carrinho do cliente, seja quantidade de cada produto, valor, etc. Um carrinho é de somente um cliente, e um cliente possui um único carrinho. Um carrinho pode conter 0 (carrinho vazio) ou muitos produtos, e o produto pode estar em 0 ou 1 carrinho (pode estar ou não estar no carrinho). |
